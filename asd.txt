@@ -1,0 +1,12 @@
+lwsgt $3, $1, $2, 0		$3 = 1
+swnor $13, $11, $12       mem[8]=0x2A
+swinc $5, $6, 4                mem[12,0xC]=6
+add $15, $7, $8 (Triggers overflow, V=1) 
+swv $16, $17 (Executes because V=1) 		mem[16]=mem[17]
+bclean 28 (Fails branch because V=1)		
+beqm $4, $1, $14, 0 (Branches to 32)
+add $0, $0, $0 (Skipped by branch)
+sub $15, $8, $8 (Sets Z=1)
+balpos 44 (Fails branch because Z=1)
+add $15, $8, $0 (Sets Z=0, N=0)
+balpos 52 (Branches to 52, stores link in $31)

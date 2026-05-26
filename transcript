@@ -1,0 +1,84 @@
+# Compile of adder.v was successful.
+# Compile of alu32.v was successful.
+# Compile of alucont.v was successful.
+# Compile of control.v was successful.
+# Compile of mult2_to_1_5.v was successful.
+# Compile of mult2_to_1_32.v was successful.
+# Compile of processor.v was successful.
+# Compile of processor_tb.v was successful.
+# Compile of shift.v was successful.
+# Compile of signext.v was successful.
+# Compile of signext5.v was successful.
+# 11 compiles, 0 failed with no errors.
+# Load canceled
+vsim work.processor_tb
+# vsim work.processor_tb 
+# Start time: 23:01:45 on May 24,2026
+# Loading work.processor_tb
+# Loading work.processor
+# Loading work.mult2_to_1_5
+# Loading work.mult2_to_1_32
+# Loading work.alu32
+# Loading work.adder
+# Loading work.control
+# Loading work.alucont
+# Loading work.signext
+# Loading work.shift
+run -all
+# Instruction Memory[0]= b0  Data Memory[0]= 00   Register[0]= 00000000
+# Instruction Memory[1]= 22  Data Memory[1]= 00   Register[1]= 00000004
+# Instruction Memory[2]= 00  Data Memory[2]= 00   Register[2]= 0000000a
+# Instruction Memory[3]= 00  Data Memory[3]= 00   Register[3]= 00000004
+# Instruction Memory[4]= 00  Data Memory[4]= 00   Register[4]= 0000000a
+# Instruction Memory[5]= 22  Data Memory[5]= 00   Register[5]= 00000006
+# Instruction Memory[6]= 38  Data Memory[6]= 00   Register[6]= 00000000
+# Instruction Memory[7]= 30  Data Memory[7]= 00   Register[7]= deadbeef
+# Instruction Memory[8]= 01  Data Memory[8]= 00   Register[8]= 00000000
+# Instruction Memory[9]= ac  Data Memory[9]= 08   Register[9]= 00000000
+# Instruction Memory[10]= 58  Data Memory[10]= 00   Register[10]= 00000010
+# Instruction Memory[11]= 20  Data Memory[11]= 00   Register[11]= 00000000
+# Instruction Memory[12]= 00  Data Memory[12]= 00   Register[12]= 00000001
+# Instruction Memory[13]= a2  Data Memory[13]= 00   Register[13]= 7fffffff
+# Instruction Memory[14]= 40  Data Memory[14]= 00   Register[14]= 00000000
+# Instruction Memory[15]= 15  Data Memory[15]= 00   Register[15]= 00000000
+# Instruction Memory[16]= 00  Data Memory[16]= 00   Register[16]= 00000000
+# Instruction Memory[17]= 64  Data Memory[17]= 00   Register[17]= 00000000
+# Instruction Memory[18]= 50  Data Memory[18]= 00   Register[18]= 00000000
+# Instruction Memory[19]= 18  Data Memory[19]= 00   Register[19]= 00000000
+# Instruction Memory[20]= 9c  Data Memory[20]= 00   Register[20]= 00000000
+# Instruction Memory[21]= 22  Data Memory[21]= 00   Register[21]= 00000000
+# Instruction Memory[22]= 00  Data Memory[22]= 00   Register[22]= 00000000
+# Instruction Memory[23]= 00  Data Memory[23]= 00   Register[23]= 00000000
+# Instruction Memory[24]= 64  Data Memory[24]= 00   Register[24]= 00000000
+# Instruction Memory[25]= 20  Data Memory[25]= 00   Register[25]= 00000000
+# Instruction Memory[26]= 00  Data Memory[26]= 00   Register[26]= 00000000
+# Instruction Memory[27]= 07  Data Memory[27]= 00   Register[27]= 00000000
+# Instruction Memory[28]= 6c  Data Memory[28]= 00   Register[28]= 00000000
+# Instruction Memory[29]= 20  Data Memory[29]= 00   Register[29]= 00000000
+# Instruction Memory[30]= 00  Data Memory[30]= 00   Register[30]= 00000000
+# =======================================================
+#    CONCISE DELTA-PRINT TESTBENCH INITIALIZED
+# =======================================================
+# TIME: 38000 ns | PC: 00000004 | Inst: 00223830
+# TIME: 78000 ns | PC: 00000008 | Inst: 01ac5820
+#   -> Mem[17] updated: de
+#   -> Mem[18] updated: ad
+#   -> Mem[19] updated: be
+#   -> Mem[20] updated: ef
+# TIME: 118000 ns | PC: 0000000c | Inst: 00a24015
+#   -> Reg[11] updated: 80000000
+# TIME: 158000 ns | PC: 00000010 | Inst: 00645018
+#   -> Reg[8] updated: 00000001
+# TIME: 198000 ns | PC: 00000014 | Inst: 9c220000
+# TIME: 238000 ns | PC: 00000018 | Inst: 64200007
+# TIME: 278000 ns | PC: 0080001c | Inst: 6c200000
+# TIME: 318000 ns | PC: 00800000 | Inst: b0220000
+#   -> Reg[31] updated: 00800020
+# TIME: 358000 ns | PC: 00800004 | Inst: 00223830
+#   -> Mem[7] updated: 0b
+# TIME: 398000 ns | PC: 00800008 | Inst: 01ac5820
+# ** Note: $stop    : C:/Users/OMEN/Desktop/FINAL/son/processor.v(213)
+#    Time: 400 ns  Iteration: 0  Instance: /processor_tb/uut
+# Break in Module processor at C:/Users/OMEN/Desktop/FINAL/son/processor.v line 213
+# End time: 23:02:30 on May 24,2026, Elapsed time: 0:00:45
+# Errors: 0, Warnings: 5
