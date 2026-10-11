@@ -21,9 +21,15 @@ Sistemin temelini oluşturan veriler çeşitli kaynaklardan aşağıdaki yöntem
 1.  `parent_chunks.json` (Ana metin blokları)
 2.  `child_chunks.json` (Arama için kullanılacak alt metin parçaları)
 
+Biz bu chunk'ları lexical ve semantical search için, aynı zamanda database oluşturmak için kullanacağız. Kullanmak için bunları gerekli notebook'larla aynı dizine manuel olarak ekleyin.
+
 ## 🗄️ 3. Vektör Veritabanı Oluşturma (ChromaDB)
 
-`chromadb.ipynb` not defterinin çalışabilmesi için bir önceki adımda oluşturulan `parent_chunks.json` ve `child_chunks.json` dosyaları bu defterle aynı dizine yerleştirilir. Bu defter çalıştırıldığında, metinler vektörize edilerek yerel bir ChromaDB veritabanı oluşturulur ve kaydedilir.
+chromadb.ipynb not defterinin çalışabilmesi için bir önceki adımda oluşturulan parent_chunks.json ve child_chunks.json dosyaları bu defterin çalışma dizinine yüklenir. Bu defter çalıştırıldığında:
+
+Veriler Türkçe dil desteği güçlü olan BAAI/bge-m3 embedding modeli kullanılarak vektörize edilir.
+Yerel bir ChromaDB veritabanı oluşturulur ve vektörler buraya kaydedilir.
+Colab ortamının geçici olmasından dolayı, veri kaybını önlemek amacıyla oluşturulan veritabanı otomatik olarak zip formatında sıkıştırılır ve Google Drive'a yedeklenir. Bu işlem oluşturulan dosyaların lokale indirilip MyDrive ana dizininin altına rag_verilerim klasörü içine manuel olarak eklenmelidir (aynı zamanda chunk dosyalarının burada bulunması gerekir).
 
 ## 🚀 4. Final RAG Sistemi ve API (RAG-Final.ipynb)
 
